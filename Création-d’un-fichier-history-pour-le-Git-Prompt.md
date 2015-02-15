@@ -4,7 +4,7 @@
 
 `vim ~/.bash_history`
 
-2. Ecrire les lignes suivantes dans le fichier
+1. Ecrire les lignes suivantes dans le fichier
 
 _export HISTCONTROL=ignoreboth_
 _export HISTSIZE=10000_
