@@ -1,10 +1,10 @@
 **# Création d’un fichier history pour le Git Prompt**
 
-1. Créer le fichier .bash_history
+* Créer le fichier .bash_history
 
 `vim ~/.bash_history`
 
-1. Ecrire les lignes suivantes dans le fichier
+* Ecrire les lignes suivantes dans le fichier
 
 _export HISTCONTROL=ignoreboth_
 
