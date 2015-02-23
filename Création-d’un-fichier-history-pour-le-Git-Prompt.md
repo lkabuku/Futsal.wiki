@@ -1,5 +1,3 @@
-# Création d’un fichier history pour le Git Prompt
-
 * Créer le fichier .bash_history
 
 `vim ~/.bash_history`
