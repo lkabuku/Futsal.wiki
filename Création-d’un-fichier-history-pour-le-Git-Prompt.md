@@ -1,4 +1,4 @@
-**# Création d’un fichier history pour le Git Prompt**
+# Création d’un fichier history pour le Git Prompt
 
 * Créer le fichier .bash_history
 
