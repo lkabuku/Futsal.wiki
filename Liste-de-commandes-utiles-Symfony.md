@@ -5,4 +5,4 @@
 `php app/console doctrine:generate:entity`
 
 * Génération d'un type de formulaire :
-`php app/console generate:doctrine:form`
+`php app/console generate:doctrine:form FutsalUserBundle:User`
