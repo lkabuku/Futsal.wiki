@@ -1,5 +1,3 @@
-## Exemples d'utilisation de l'opérateur de bit '|' = OU binaire
-
 `define('FLAG_A', 1); /// 0001`
 
 `define('FLAG_B', 2); /// 0010`
