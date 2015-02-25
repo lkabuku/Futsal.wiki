@@ -19,6 +19,7 @@ Cas d'utiisations pratiques:
 constantes définies dans PHP coome suit :
 
 `define ('E_ALL', 30719);`
+
 `define ('E_STRICT', 2048);`
 
 Dans symfony: \vendor\symfony\symfony\src\Symfony\Component\Validator\Constraints\IpValidator.php
