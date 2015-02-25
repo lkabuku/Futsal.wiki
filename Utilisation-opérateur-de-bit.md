@@ -1,8 +1,11 @@
 Exemples d'utilisation de l'opérateur de bit '|' = OU binaire
 
 `define('FLAG_A', 1); /// 0001`
+
 `define('FLAG_B', 2); /// 0010`
+
 `define('FLAG_C', 3); /// 0011`
+
 `define('FLAG_D', 4); /// 0100`
 
 FLAG_A | FLAG_D équivaut à l'opération logique 1 | 100 => 101 <=> 5
