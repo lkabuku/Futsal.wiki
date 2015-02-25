@@ -1,4 +1,4 @@
-Exemples d'utilisation de l'opérateur de bit '|' = OU binaire
+# Exemples d'utilisation de l'opérateur de bit '|' = OU binaire
 
 `define('FLAG_A', 1); /// 0001`
 
@@ -11,6 +11,7 @@ Exemples d'utilisation de l'opérateur de bit '|' = OU binaire
 FLAG_A | FLAG_D équivaut à l'opération logique 1 | 100 => 101 <=> 5
 
 De même que pour les autres opérteurs, on peut écrire :
+
 `$x |= 2; <=> $x = $x | 2;`
 
 Cas d'utiisations pratiques :
