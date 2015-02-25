@@ -12,8 +12,12 @@ De même que pour les autres opérteurs, on peut écrire :
 
 `$x |= 2; <=> $x = $x | 2;`
 
-Cas d'utiisations pratiques :
-`error_reporting(E_ALL | E_STRICT);  constantes définies dans PHP coome suit :`
+Cas d'utiisations pratiques:
+
+`error_reporting(E_ALL | E_STRICT);`  
+
+constantes définies dans PHP coome suit :
+
 `define ('E_ALL', 30719);`
 `define ('E_STRICT', 2048);`
 
