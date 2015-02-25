@@ -12,7 +12,7 @@ De même que pour les autres opérteurs, on peut écrire :
 
 `$x |= 2; <=> $x = $x | 2;`
 
-Cas d'utiisations pratiques:
+Cas d'utilisations pratiques:
 
 `error_reporting(E_ALL | E_STRICT);`  
 
