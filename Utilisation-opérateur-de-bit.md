@@ -18,8 +18,9 @@ Cas d'utiisations pratiques :
 `define ('E_ALL', 30719);`
 `define ('E_STRICT', 2048);`
 
-dans symfony:
+Dans symfony:
 C:\wamp\www\nexitysf2\vendor\symfony\symfony\src\Symfony\Component\Validator\Constraints\IpValidator.php
-Exemple: 
+Exemple:
 `$flag = FILTER_FLAG_IPV4 | FILTER_FLAG_NO_PRIV_RANGE; (l 53)`
+
 `$flag = FILTER_FLAG_IPV4 | FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE; (l 77)`
