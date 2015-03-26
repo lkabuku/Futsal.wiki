@@ -36,7 +36,7 @@ $dbPlatform = $connection->getDatabasePlatform();
 $connection->query('SET FOREIGN_KEY_CHECKS=0');
 $q = $dbPlatform->getTruncateTableSql($cmd->getTableName());
 $connection->executeUpdate($q);
-$connection->query('SET FOREIGN_KEY_CHECKS=1');
+$connection->query('SET FOREIGN_KEY_CHECKS=1');`
 
 
 How to delete a table with rollback/commit functionalty.
@@ -45,9 +45,9 @@ But, if you want rollback/commit functionality, you must use DELETE FROM: (Below
 
 `$cmd = $em->getClassMetadata($className);
 $connection = $em->getConnection();
-$connection->beginTransaction();`
+$connection->beginTransaction();
 
-`try {
+try {
     $connection->query('SET FOREIGN_KEY_CHECKS=0');
     $connection->query('DELETE FROM '.$cmd->getTableName());
     // Beware of ALTER TABLE here--it's another DDL statement and will cause
