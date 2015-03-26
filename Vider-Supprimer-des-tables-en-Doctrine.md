@@ -59,3 +59,5 @@ try {
 }`
 
 If you need to reset the auto increment value, remember to call ALTER TABLE <tableName> AUTO_INCREMENT = 1.
+
+Source : http://stackoverflow.com/questions/9686888/how-to-truncate-a-table-using-doctrine-2
