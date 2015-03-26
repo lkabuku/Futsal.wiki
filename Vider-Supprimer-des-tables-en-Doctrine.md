@@ -30,32 +30,32 @@ If you really must, here's how to truncate
 
 Now, with all that said. If you really want to truncate a table using Doctrine2, use this: (Below is the portion of Maxence's answer that correctly truncates a table)
 
-`$cmd = $em->getClassMetadata($className);`
-`$connection = $em->getConnection();`
-`$dbPlatform = $connection->getDatabasePlatform();`
-`$connection->query('SET FOREIGN_KEY_CHECKS=0');`
-`$q = $dbPlatform->getTruncateTableSql($cmd->getTableName());`
-`$connection->executeUpdate($q);`
-`$connection->query('SET FOREIGN_KEY_CHECKS=1');`
+`$cmd = $em->getClassMetadata($className);
+$connection = $em->getConnection();
+$dbPlatform = $connection->getDatabasePlatform();
+$connection->query('SET FOREIGN_KEY_CHECKS=0');
+$q = $dbPlatform->getTruncateTableSql($cmd->getTableName());
+$connection->executeUpdate($q);
+$connection->query('SET FOREIGN_KEY_CHECKS=1');
 
 
 How to delete a table with rollback/commit functionalty.
 
 But, if you want rollback/commit functionality, you must use DELETE FROM: (Below is a modified version of Maxence's answer.)
 
-`$cmd = $em->getClassMetadata($className);`
-`$connection = $em->getConnection();`
-`$connection->beginTransaction();`
+`$cmd = $em->getClassMetadata($className);
+$connection = $em->getConnection();
+$connection->beginTransaction();`
 
-`try {`
-    `$connection->query('SET FOREIGN_KEY_CHECKS=0');`
-    `$connection->query('DELETE FROM '.$cmd->getTableName());`
-    `// Beware of ALTER TABLE here--it's another DDL statement and will cause`
-    `// an implicit commit.`
-    `$connection->query('SET FOREIGN_KEY_CHECKS=1');`
-    `$connection->commit();`
-`} catch (\Exception $e) {`
-    `$connection->rollback();`
-`}`
+`try {
+    $connection->query('SET FOREIGN_KEY_CHECKS=0');
+    $connection->query('DELETE FROM '.$cmd->getTableName());
+    // Beware of ALTER TABLE here--it's another DDL statement and will cause
+    // an implicit commit.
+    $connection->query('SET FOREIGN_KEY_CHECKS=1');
+    $connection->commit();
+} catch (\Exception $e) {
+    $connection->rollback();
+}`
 
 If you need to reset the auto increment value, remember to call ALTER TABLE <tableName> AUTO_INCREMENT = 1.
