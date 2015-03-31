@@ -15,3 +15,6 @@
 
 * Production de l'entité et passage en annotation
 `php app/console doctrine:mapping:import FutsalUserBundle annotation --force`
+
+* Chargement de data fixtures
+php app/console doctrine:fixtures:load
