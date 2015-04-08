@@ -5,7 +5,7 @@
 `php app/console doctrine:generate:entity`
 
 * Génération des getters et setters de l'entité :
-`php app/console doctrine:generate:entities FutsalUserBundle`
+`php app/console doctrine:generate:entities FutsalTournamentBundle --no-backup`
 
 * Génération d'un type de formulaire :
 `php app/console generate:doctrine:form FutsalUserBundle:User`
